@@ -1,0 +1,54 @@
+{
+  "channel": "apps",
+  "id": "hr-solution-pack",
+  "key": "hr-solution-pack",
+  "name": "hr-solution-pack",
+  "title": "HR & Recruiting Solution Pack",
+  "version": "0.6.0",
+  "type": "bundle",
+  "entry": "manifest.json",
+  "description": "Parent solution bundle for HR onboarding with required modules, controlled-pilot funnel assets, and install-and-choose upsell flow.",
+  "tags": [
+    "hr",
+    "recruiting",
+    "bundle",
+    "install-and-choose",
+    "workflow",
+    "documents",
+    "ai",
+    "pilot",
+    "workflow-evidence",
+    "funnel",
+    "country-pack",
+    "compliance-preview",
+    "human-review",
+    "payroll-scope",
+    "benefits-scope",
+    "handoff",
+    "analytics-parity",
+    "server-side-tracking",
+    "smoke-checklist",
+    "route-preflight",
+    "onboarding-smoke"
+  ],
+  "dependencies": [
+    "hr-module",
+    "recruiting-module"
+  ],
+  "files": [
+    "manifest.json",
+    "README.md"
+  ],
+  "relatedSolutionAssets": [
+    "../../solution/packs/hr-management.meta.json",
+    "../../solution/packs/hr-management.funnel.json",
+    "../../solution/packs/hr-management.onboarding.json",
+    "../../solution/packs/hr-management-readiness.md",
+    "../../schemas/hr/country-compliance-preview.schema.json",
+    "../../schemas/hr/payroll-benefits-scope.schema.json",
+    "../../solution/packs/hr-management.analytics.json",
+    "../../schemas/hr/analytics-parity.schema.json",
+    "../../solution/packs/hr-management.smoke.json",
+    "../../schemas/hr/pilot-smoke-checklist.schema.json"
+  ]
+}

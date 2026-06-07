@@ -1,0 +1,81 @@
+{
+  "packageName": "hr-solution-pack",
+  "displayName": "HR & Recruiting Solution Pack",
+  "version": "0.6.0",
+  "scope": "solution",
+  "description": "Parent package for the HR solution with install-and-choose onboarding, minimum module requirements, and controlled-pilot funnel assets.",
+  "dependsOn": [
+    "hr-module",
+    "recruiting-module"
+  ],
+  "maturity": "beta",
+  "minimumModuleRequirements": [
+    "hr-module",
+    "recruiting-module"
+  ],
+  "installAndChoose": {
+    "enabled": true,
+    "defaultSelection": [
+      "hr-module",
+      "recruiting-module"
+    ],
+    "optionalSelection": [
+      "workflow",
+      "documents",
+      "ai"
+    ],
+    "cta": {
+      "label": "Install & choose HR stack",
+      "url": "https://robo-meister.com/buy_full?intent=hr_solution_pack&application=hr-solution-pack&install=1&choose=hr-module,recruiting-module,workflow,documents,ai"
+    }
+  },
+  "exports": {
+    "bundleReadme": "README.md",
+    "solutionMetadata": "../../solution/packs/hr-management.meta.json",
+    "solutionFunnel": "../../solution/packs/hr-management.funnel.json",
+    "solutionOnboarding": "../../solution/packs/hr-management.onboarding.json",
+    "readinessAssessment": "../../solution/packs/hr-management-readiness.md",
+    "countryCompliancePreviewSchema": "../../schemas/hr/country-compliance-preview.schema.json",
+    "payrollBenefitsScopeSchema": "../../schemas/hr/payroll-benefits-scope.schema.json",
+    "analyticsParity": "../../solution/packs/hr-management.analytics.json",
+    "analyticsParitySchema": "../../schemas/hr/analytics-parity.schema.json",
+    "pilotSmokeChecklist": "../../solution/packs/hr-management.smoke.json",
+    "pilotSmokeChecklistSchema": "../../schemas/hr/pilot-smoke-checklist.schema.json"
+  },
+  "storeMetadata": {
+    "storeTitle": "HR & Recruiting Solution Pack",
+    "storeSummary": "Start with required HR + Recruiting modules, then run a controlled workflow pilot with optional Workflow, Documents, and AI add-ons during install.",
+    "solutionScope": "HR",
+    "subscriptionRelation": "Parent bundle for /solution/hr install-and-choose onboarding.",
+    "includedCapabilities": [
+      "hr_funnel_bootstrap",
+      "recruiting_pipeline_bootstrap",
+      "install_and_choose_module_selector",
+      "workflow_qualification_routing",
+      "pilot_metrics_configuration",
+      "country_compliance_preview",
+      "human_review_checklist",
+      "payroll_benefits_scope_guard",
+      "external_payroll_benefits_handoff",
+      "analytics_parity_evidence",
+      "server_side_tracking_trigger_seed",
+      "pilot_smoke_checklist",
+      "authenticated_route_export_preflight"
+    ],
+    "roadmapTodo": [
+      "wire module pricing profiles for install-and-choose",
+      "connect package to live marketplace listing",
+      "add ready-to-use onboarding workflow templates",
+      "wire pixel and server-side analytics parity for HR funnel and compliance-preview stages",
+      "add authenticated route and first-run onboarding smoke tests"
+    ],
+    "funnelRef": "../../solution/packs/hr-management.funnel.json",
+    "onboardingRef": "../../solution/packs/hr-management.onboarding.json",
+    "readinessRef": "../../solution/packs/hr-management-readiness.md",
+    "countryCompliancePreviewSchemaRef": "../../schemas/hr/country-compliance-preview.schema.json",
+    "payrollBenefitsScopeSchemaRef": "../../schemas/hr/payroll-benefits-scope.schema.json",
+    "analyticsParityRef": "../../solution/packs/hr-management.analytics.json",
+    "pilotSmokeChecklistRef": "../../solution/packs/hr-management.smoke.json"
+  },
+  "rolloutStatus": "beta"
+}
